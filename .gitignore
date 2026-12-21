@@ -1,0 +1,8 @@
+# 敏感信息永不提交
+*.key
+*.pem
+.env
+*token*
+*secret*
+*password*
+subscription.txt
